@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-copper: var(--copper);
+  --color-copper-soft: var(--copper-soft);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.97 0.003 170);
+  --foreground: oklch(0.21 0.02 170);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.02 170);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --primary: oklch(0.48 0.09 172);
+  --primary-foreground: oklch(1 0 0);
+  --primary-hover: oklch(0.41 0.08 172);
+  --primary-soft: oklch(0.955 0.02 170);
+  --secondary: oklch(0.955 0.007 165);
+  --secondary-foreground: oklch(0.21 0.02 170);
+  --muted: oklch(0.955 0.007 165);
+  --muted-foreground: oklch(0.48 0.02 170);
+  --accent: oklch(0.955 0.02 170);
+  --accent-foreground: oklch(0.41 0.08 172);
+  --copper: oklch(0.63 0.13 48);
+  --copper-soft: oklch(0.96 0.02 55);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(0.92 0.008 165);
+  --input: oklch(0.92 0.008 165);
+  --ring: oklch(0.48 0.09 172);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.21 0.02 170);
+  --sidebar-primary: oklch(0.48 0.09 172);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.955 0.02 170);
+  --sidebar-accent-foreground: oklch(0.41 0.08 172);
+  --sidebar-border: oklch(0.92 0.008 165);
+
+  /* Frozen Core module contract defaults aligned to Deniz3 accounting palette */
+  --fc-bg: #F4F7F6;
+  --fc-surface: #FFFFFF;
+  --fc-border: #E4EBE8;
+  --fc-text: #101B18;
+  --fc-muted: #6E7F79;
+  --fc-primary: #157A6E;
+  --fc-accent: #C76B35;
+  --fc-pad: 24px;
+  --fc-radius: 12px;
+  --fc-font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.984 0.003 247.858);
+  --card: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.984 0.003 247.858);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --primary: oklch(0.62 0.11 172);
+  --primary-foreground: oklch(0.14 0.02 170);
+  --primary-hover: oklch(0.68 0.11 172);
+  --primary-soft: oklch(0.26 0.04 172);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --muted: oklch(0.279 0.041 260.031);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.279 0.041 260.031);
+  --accent-foreground: oklch(0.984 0.003 247.858);
+  --copper: oklch(0.72 0.14 48);
+  --copper-soft: oklch(0.28 0.05 48);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.62 0.11 172);
+  --sidebar: oklch(0.18 0.04 265);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.62 0.11 172);
+  --sidebar-primary-foreground: oklch(0.14 0.02 170);
+  --sidebar-accent: oklch(0.26 0.04 172);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(1 0 0 / 10%);
+
+  --fc-bg: #0F172A;
+  --fc-surface: #1E293B;
+  --fc-border: #334155;
+  --fc-text: #F8FAFC;
+  --fc-muted: #94A3B8;
+  --fc-primary: #2DD4BF;
+  --fc-accent: #E88B53;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body[data-fc-printing='true'] {
+    background-color: #ffffff !important;
+    color: #101b18 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body[data-fc-printing='true'] #root {
+    display: none !important;
+  }
+
+  body[data-fc-printing='true'] .fc-print-overlay {
+    position: static !important;
+    inset: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  body[data-fc-printing='true'] .fc-print-sheet {
+    max-width: 100% !important;
+    width: 100% !important;
+    max-height: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body[data-fc-printing='true'] .fc-print-hide {
+    display: none !important;
+  }
+}

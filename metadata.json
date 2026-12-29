@@ -1,0 +1,8 @@
+{
+  "name": "Remix Frozen Core Builder Engine",
+  "description": "Modulare Web-Builder-Engine mit hierarchischer Modul-Navigation, zentralem Design- und Datenbank-Modul, Git-Submodul-Handoff und Sliding-Window-Gedächtnis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
